@@ -1,3 +1,5 @@
 message = "hello world"
 print(message)
-print("i like you")
+a = type(message)
+print(a)
+print(dir(__builtins__))
